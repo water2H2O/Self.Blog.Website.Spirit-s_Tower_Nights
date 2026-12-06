@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-13T15:59:03.047Z",
+  "fetchedAt": "2026-12-06T08:45:24.946Z",
   "source": "platform.deepseek.com/usage（页面导出） + 中转站导出",
   "note": "平台用量导出；tokens = 输入 + 输出 + 缓存命中（其中缓存单列在 cacheRead）",
   "months": [
@@ -18,28 +18,29 @@
     "2026-11-01_2026-11-07",
     "2026-11-03_2026-11-09",
     "2026-11-04_2026-11-10",
-    "2026-11-07_2026-11-13"
+    "2026-11-07_2026-11-13",
+    "2026-11-07_2026-12-06"
   ],
   "dimension": "model",
   "series": [
     {
       "label": "官方 · deepseek-flash",
-      "tokens": 5777781952,
-      "share": 83.5,
-      "cost": 273.7098,
-      "requests": 19995
+      "tokens": 6457173776,
+      "share": 84.1,
+      "cost": 317.551,
+      "requests": 22788
     },
     {
       "label": "中转站 · gpt-6.1-sol",
-      "tokens": 835055902,
-      "share": 12.1,
-      "cost": 36.8672,
-      "requests": 6009
+      "tokens": 921069366,
+      "share": 12,
+      "cost": 40.774,
+      "requests": 6309
     },
     {
       "label": "中转站 · claude-opus-5-5",
       "tokens": 206592653,
-      "share": 3,
+      "share": 2.7,
       "cost": 65.329,
       "requests": 1055
     },
@@ -60,7 +61,7 @@
     {
       "label": "中转站 · gemini-4-argon",
       "tokens": 18084512,
-      "share": 0.3,
+      "share": 0.2,
       "cost": 16.6565,
       "requests": 98
     },
@@ -74,7 +75,7 @@
     {
       "label": "中转站 · gpt-6-astra",
       "tokens": 10526515,
-      "share": 0.2,
+      "share": 0.1,
       "cost": 4.831,
       "requests": 72
     },
@@ -131,17 +132,17 @@
     }
   ],
   "totals": {
-    "tokens": 6916329150,
-    "input": 66452449,
-    "output": 16985519,
-    "cacheRead": 5710273662,
-    "requests": 27841,
-    "cost": 427.7154
+    "tokens": 7681734438,
+    "input": 82305765,
+    "output": 19536251,
+    "cacheRead": 6371261438,
+    "requests": 30940,
+    "cost": 475.8104
   },
   "models": [
     {
       "model": "deepseek-flash",
-      "tokens": 5777781952
+      "tokens": 6457173776
     },
     {
       "model": "deepseek-v4-pro",
@@ -969,26 +970,426 @@
     },
     {
       "date": "2026-11-13",
-      "tokens": 151496829,
-      "input": 1487078,
-      "output": 601288,
-      "cacheRead": 137465600,
-      "requests": 678,
-      "cost": 10.837718,
+      "tokens": 157135041,
+      "input": 1496681,
+      "output": 643564,
+      "cacheRead": 141831040,
+      "requests": 724,
+      "cost": 11.153523,
       "hours": 1,
       "parts": {
-        "官方 · deepseek-flash": 139553966,
+        "官方 · deepseek-flash": 143971285,
         "中转站 · claude-opus-5-5": 3598696,
         "中转站 · claude-sonnet-5": 2896020,
         "中转站 · gemini-4-carbon": 1546,
         "中转站 · gemini-4-argon": 23393,
         "中转站 · gemini-3.8-flash": 454,
-        "中转站 · gpt-6.1-sol": 5422754
+        "中转站 · gpt-6.1-sol": 6643647
       },
       "open": 88350494,
-      "close": 151496829,
-      "high": 151496829,
+      "close": 157135041,
+      "high": 157135041,
       "low": 88350494
+    },
+    {
+      "date": "2026-11-14",
+      "tokens": 75484012,
+      "input": 316745,
+      "output": 360101,
+      "cacheRead": 73883264,
+      "requests": 356,
+      "cost": 3.281976,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 74560110,
+        "中转站 · gpt-6.1-sol": 923902
+      },
+      "open": 157135041,
+      "close": 75484012,
+      "high": 157135041,
+      "low": 75484012
+    },
+    {
+      "date": "2026-11-15",
+      "tokens": 48844647,
+      "input": 1950069,
+      "output": 106866,
+      "cacheRead": 46787712,
+      "requests": 161,
+      "cost": 3.328287,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 48844647
+      },
+      "open": 75484012,
+      "close": 48844647,
+      "high": 75484012,
+      "low": 48844647
+    },
+    {
+      "date": "2026-11-16",
+      "tokens": 138123013,
+      "input": 3201696,
+      "output": 483538,
+      "cacheRead": 134332288,
+      "requests": 516,
+      "cost": 9.247837,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 138017522,
+        "中转站 · gpt-6.1-sol": 105491
+      },
+      "open": 48844647,
+      "close": 138123013,
+      "high": 138123013,
+      "low": 48844647
+    },
+    {
+      "date": "2026-11-17",
+      "tokens": 190733761,
+      "input": 1164838,
+      "output": 383515,
+      "cacheRead": 189185408,
+      "requests": 456,
+      "cost": 6.783165,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 190733761
+      },
+      "open": 138123013,
+      "close": 190733761,
+      "high": 190733761,
+      "low": 138123013
+    },
+    {
+      "date": "2026-11-18",
+      "tokens": 99197293,
+      "input": 777236,
+      "output": 92231,
+      "cacheRead": 48388992,
+      "requests": 205,
+      "cost": 4.272013,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 49258459,
+        "中转站 · gpt-6.1-sol": 49938834
+      },
+      "open": 190733761,
+      "close": 99197293,
+      "high": 190733761,
+      "low": 99197293
+    },
+    {
+      "date": "2026-11-19",
+      "tokens": 36082142,
+      "input": 130248,
+      "output": 68540,
+      "cacheRead": 2676480,
+      "requests": 151,
+      "cost": 3.105034,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 2875268,
+        "中转站 · gpt-6.1-sol": 33206874
+      },
+      "open": 99197293,
+      "close": 36082142,
+      "high": 99197293,
+      "low": 36082142
+    },
+    {
+      "date": "2026-11-20",
+      "tokens": 24402371,
+      "input": 542204,
+      "output": 49863,
+      "cacheRead": 23810304,
+      "requests": 70,
+      "cost": 1.217862,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 24402371
+      },
+      "open": 36082142,
+      "close": 24402371,
+      "high": 36082142,
+      "low": 24402371
+    },
+    {
+      "date": "2026-11-21",
+      "tokens": 472152,
+      "input": 32084,
+      "output": 25476,
+      "cacheRead": 414592,
+      "requests": 14,
+      "cost": 0.14228,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 472152
+      },
+      "open": 24402371,
+      "close": 472152,
+      "high": 24402371,
+      "low": 472152
+    },
+    {
+      "date": "2026-11-22",
+      "tokens": 5263223,
+      "input": 75119,
+      "output": 5130,
+      "cacheRead": 4565504,
+      "requests": 42,
+      "cost": 0.24433,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 4645753,
+        "中转站 · gpt-6.1-sol": 617470
+      },
+      "open": 472152,
+      "close": 5263223,
+      "high": 5263223,
+      "low": 472152
+    },
+    {
+      "date": "2026-11-23",
+      "tokens": 16639290,
+      "input": 1755284,
+      "output": 54054,
+      "cacheRead": 14829952,
+      "requests": 107,
+      "cost": 2.386599,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 16639290
+      },
+      "open": 5263223,
+      "close": 16639290,
+      "high": 16639290,
+      "low": 5263223
+    },
+    {
+      "date": "2026-11-24",
+      "tokens": 13069176,
+      "input": 1364755,
+      "output": 51813,
+      "cacheRead": 11652608,
+      "requests": 79,
+      "cost": 1.839089,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 13069176
+      },
+      "open": 16639290,
+      "close": 13069176,
+      "high": 16639290,
+      "low": 13069176
+    },
+    {
+      "date": "2026-11-25",
+      "tokens": 43930,
+      "input": 24250,
+      "output": 6240,
+      "cacheRead": 13440,
+      "requests": 46,
+      "cost": 0.114154,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 43930
+      },
+      "open": 13069176,
+      "close": 43930,
+      "high": 13069176,
+      "low": 43930
+    },
+    {
+      "date": "2026-11-26",
+      "tokens": 26775275,
+      "input": 243291,
+      "output": 345104,
+      "cacheRead": 26186880,
+      "requests": 256,
+      "cost": 2.177202,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 26775275
+      },
+      "open": 43930,
+      "close": 26775275,
+      "high": 26775275,
+      "low": 43930
+    },
+    {
+      "date": "2026-11-27",
+      "tokens": 20823510,
+      "input": 1079357,
+      "output": 40217,
+      "cacheRead": 19703936,
+      "requests": 43,
+      "cost": 1.634304,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 20823510
+      },
+      "open": 26775275,
+      "close": 20823510,
+      "high": 26775275,
+      "low": 20823510
+    },
+    {
+      "date": "2026-11-28",
+      "tokens": 2814003,
+      "input": 1763,
+      "output": 592,
+      "cacheRead": 2811648,
+      "requests": 4,
+      "cost": 0.060364,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 2814003
+      },
+      "open": 20823510,
+      "close": 2814003,
+      "high": 20823510,
+      "low": 2814003
+    },
+    {
+      "date": "2026-11-29",
+      "tokens": 23802615,
+      "input": 1067250,
+      "output": 249733,
+      "cacheRead": 22485632,
+      "requests": 169,
+      "cost": 2.515895,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 23802615
+      },
+      "open": 2814003,
+      "close": 23802615,
+      "high": 23802615,
+      "low": 2814003
+    },
+    {
+      "date": "2026-11-30",
+      "tokens": 9645056,
+      "input": 51635,
+      "output": 62541,
+      "cacheRead": 9530880,
+      "requests": 55,
+      "cost": 0.56908,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 9645056
+      },
+      "open": 23802615,
+      "close": 9645056,
+      "high": 23802615,
+      "low": 9645056
+    },
+    {
+      "date": "2026-12-01",
+      "tokens": 12202063,
+      "input": 264382,
+      "output": 20369,
+      "cacheRead": 11917312,
+      "requests": 30,
+      "cost": 1.071363,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 12202063
+      },
+      "open": 9645056,
+      "close": 12202063,
+      "high": 12202063,
+      "low": 9645056
+    },
+    {
+      "date": "2026-12-03",
+      "tokens": 11529611,
+      "input": 1371443,
+      "output": 79064,
+      "cacheRead": 10079104,
+      "requests": 264,
+      "cost": 3.197126,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 11529611
+      },
+      "open": 12202063,
+      "close": 11529611,
+      "high": 12202063,
+      "low": 11529611
+    },
+    {
+      "date": "2026-12-04",
+      "tokens": 954682,
+      "input": 405179,
+      "output": 4095,
+      "cacheRead": 545408,
+      "requests": 5,
+      "cost": 0.432467,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 954682
+      },
+      "open": 11529611,
+      "close": 954682,
+      "high": 11529611,
+      "low": 954682
+    },
+    {
+      "date": "2026-12-05",
+      "tokens": 1818668,
+      "input": 5716,
+      "output": 2392,
+      "cacheRead": 1810560,
+      "requests": 10,
+      "cost": 0.051495,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 1818668
+      },
+      "open": 954682,
+      "close": 1818668,
+      "high": 1818668,
+      "low": 954682
+    },
+    {
+      "date": "2026-12-06",
+      "tokens": 1046583,
+      "input": 19169,
+      "output": 16982,
+      "cacheRead": 1010432,
+      "requests": 14,
+      "cost": 0.107306,
+      "hours": 1,
+      "parts": {
+        "官方 · deepseek-flash": 1046583
+      },
+      "open": 1818668,
+      "close": 1046583,
+      "high": 1818668,
+      "low": 1046583
     }
-  ]
+  ],
+  "localRelay": {
+    "source": "本机 DSH 记录（~/.dsh/.dshw-usage.json）",
+    "note": "中转站停止导出后的补充记录。次数按「回合」计，token 只覆盖一部分（约为中转站导出值的 40%~90%），cost 是本地估算；因此不参与上面的合计、占比与图表。",
+    "after": "2026-11-22",
+    "days": [
+      {
+        "date": "2026-11-15",
+        "model": "gemini-4-argon",
+        "requests": 5,
+        "tokens": 1276622,
+        "cost": 1.3
+      },
+      {
+        "date": "2026-12-01",
+        "model": "gemini-4-argon",
+        "requests": 1,
+        "tokens": 4785,
+        "cost": 0.02
+      }
+    ]
+  }
 }
